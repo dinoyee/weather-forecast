@@ -20,4 +20,11 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "WeatherForecast"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 include(":app")
+include(":feature:home")
+include(":feature:search")
+include(":core:designsystem")
+include(":core:network")
+include(":core:data")
+include(":core:model")

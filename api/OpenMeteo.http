@@ -1,0 +1,17 @@
+#查詢地點API
+GET https://geocoding-api.open-meteo.com/v1/search
+    ?name=Tokyo
+    &count=100
+    &language=zh
+Accept: application/json
+###
+
+#查詢天氣API
+GET https://api.open-meteo.com/v1/forecast
+    ?latitude=25.084
+    &longitude=121.697
+    &current=temperature_2m,weather_code
+    &daily=temperature_2m_max,temperature_2m_min,weather_code
+    &timezone=auto
+Accept: application/json
+###
