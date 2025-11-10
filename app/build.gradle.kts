@@ -1,19 +1,14 @@
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
+    id("weatherforecast.android.application")
+    id("weatherforecast.android.compose")
     alias(libs.plugins.kotlin.compose)
 }
 
 android {
     namespace = "com.dinoyee.weatherforecast"
-    compileSdk {
-        version = release(36)
-    }
 
     defaultConfig {
         applicationId = "com.dinoyee.weatherforecast"
-        minSdk = 26
-        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
@@ -28,16 +23,6 @@ android {
                 "proguard-rules.pro"
             )
         }
-    }
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
-    }
-    kotlinOptions {
-        jvmTarget = "11"
-    }
-    buildFeatures {
-        compose = true
     }
 }
 
