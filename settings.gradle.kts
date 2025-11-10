@@ -20,6 +20,7 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "WeatherForecast"
+includeBuild("build-logic")
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 include(":app")
 include(":feature:home")
